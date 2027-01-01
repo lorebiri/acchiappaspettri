@@ -66,7 +66,7 @@ jobs:
           test -f _site/index.html && test -f _site/app/ui.js && test -f _site/i18n/en.js
           test -f _site/scarica/index.html && test -f _site/scarica/en/index.html && test -f _site/scarica/img/desktop-spazio.webp
           grep -q 'href="../"' _site/scarica/index.html
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with: { path: ./_site }
       - id: deploy
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
